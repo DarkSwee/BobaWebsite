@@ -1,0 +1,12 @@
+img{
+    height: 256px;
+}
+
+body{
+    text-align: center;
+    color: aliceblue;
+    font-family: "Orbitron", sans-serif;
+    background-image: url(https://media1.tenor.com/m/IWow8YMimVYAAAAd/cherno-alpha-pacific-rim.gif);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
